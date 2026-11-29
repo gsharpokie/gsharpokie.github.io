@@ -48,6 +48,14 @@ h2{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.08em;t
 footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
+.jump{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:36px 0 0}
+.jump .eyebrow{margin-right:4px}
+.jump a{font-size:15px;font-weight:600;text-decoration:none;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.jump a:hover{border-color:var(--muted)}
+.top{margin:18px 0 0;text-align:right;font-size:14px;color:var(--muted)}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h2[id]{scroll-margin-top:16px}
 /* Main landmark for screen readers; keeps the same spacing as before. */
 .wrap-main { display: block; }
 .a11y p,.a11y li{font-size:15px;line-height:1.6;max-width:46rem}
@@ -56,7 +64,7 @@ footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-si
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="wrap" id="top">
   <header>
     <div class="eyebrow">Interactive projects</div>
     <h1>Gwen <span>Sharp</span></h1>
@@ -65,8 +73,15 @@ footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-si
     <div class="links"><a href="https://x.com/gsharpokie" target="_blank" rel="noopener">@gsharpokie on X</a><a href="https://github.com/gsharpokie" target="_blank" rel="noopener">GitHub</a></div>
   </header>
   <main class="wrap-main">
+  <nav class="jump" aria-label="Project categories">
+    <span class="eyebrow">Jump to</span>
+    <a href="#perception">Perception and reality</a>
+    <a href="#identity">Gender, race, and identity</a>
+    <a href="#culture">Culture and social change</a>
+    <a href="#data">Reading data</a>
+  </nav>
 
-  <h2>Perception and reality</h2>
+  <h2 id="perception">Perception and reality</h2>
   <p class="groupnote">How close is what we believe to what the data show?</p>
   <div class="projects">
     <a class="card" href="/better-or-worse/">
@@ -127,7 +142,9 @@ footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-si
     </a>
   </div>
 
-  <h2>Gender, race, and identity</h2>
+  <p class="top"><a href="#top">Back to top ↑</a></p>
+
+  <h2 id="identity">Gender, race, and identity</h2>
   <p class="groupnote">Who counts as what, and who decides?</p>
   <div class="projects">
     <a class="card" href="/equal-on-what/">
@@ -180,7 +197,9 @@ footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-si
     </a>
   </div>
 
-  <h2>Culture and social change</h2>
+  <p class="top"><a href="#top">Back to top ↑</a></p>
+
+  <h2 id="culture">Culture and social change</h2>
   <p class="groupnote">How norms, tastes, and lives shift over time.</p>
   <div class="projects">
     <a class="card" href="/babynames/">
@@ -225,7 +244,9 @@ footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-si
     </a>
   </div>
 
-  <h2>Reading data</h2>
+  <p class="top"><a href="#top">Back to top ↑</a></p>
+
+  <h2 id="data">Reading data</h2>
   <p class="groupnote">Tools for thinking about where numbers come from.</p>
   <div class="projects">
     <a class="card" href="/samplingsim/">
@@ -245,6 +266,8 @@ footer{margin-top:64px;padding-top:14px;border-top:1px solid var(--line);font-si
       </div>
     </a>
   </div>
+
+  <p class="top"><a href="#top">Back to top ↑</a></p>
 
   <section class="a11y" aria-labelledby="a11y">
     <h2 id="a11y">Accessibility</h2>
