@@ -61,18 +61,25 @@ h2[id]{scroll-margin-top:16px}
 .a11y p,.a11y li{font-size:15px;line-height:1.6;max-width:46rem}
 .a11y ul{padding-left:1.2rem;margin:0 0 12px}
 .a11y p{margin:0 0 12px}
+
+/* accessibility helpers */
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link { position: absolute; left: .75rem; top: -4rem; z-index: 10000; padding: .55rem .9rem; background: #111; color: #fff; border-radius: 6px; font-weight: 600; text-decoration: none; outline: 3px solid #fff; outline-offset: 0; }
+.skip-link:focus { top: .75rem; }
+main:focus { outline: none; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div class="wrap" id="top">
   <header>
     <div class="eyebrow">Interactive projects</div>
     <h1>Gwen <span>Sharp</span></h1>
     <p class="intro">Sociology professor, editor of the intro textbook <em>A Sociology Experiment</em>, and displaced farm girl. I’m interested in gaps between what we think is true about the social world and what data actually show.</p>
     <p class="intro sub">With 3 dogs, 3 cats, and 1 spouse, I’m at my legal limit for all species. Okie raised, Vegas located.</p>
-    <div class="links"><a href="https://x.com/gsharpokie" target="_blank" rel="noopener">@gsharpokie on X</a><a href="https://github.com/gsharpokie" target="_blank" rel="noopener">GitHub</a></div>
+    <div class="links"><a href="https://x.com/gsharpokie" target="_blank" rel="noopener">@gsharpokie on X<span class="vh"> (opens in a new tab)</span></a><a href="https://github.com/gsharpokie" target="_blank" rel="noopener">GitHub<span class="vh"> (opens in a new tab)</span></a></div>
   </header>
-  <main class="wrap-main">
+  <main id="main" class="wrap-main" tabindex="-1">
   <nav class="jump" aria-label="Project categories">
     <span class="eyebrow">Jump to</span>
     <a href="#perception">Perception and reality</a>
@@ -207,7 +214,7 @@ h2[id]{scroll-margin-top:16px}
       <img src="/ancientasia/preview.png" alt="Who Else Was Here? A map of China and its neighbors with marks for each fossil find." width="1200" height="630" loading="lazy">
       <div class="txt">
         <h3>Who Else Was Here?</h3>
-        <p>Which other kinds of humans lived in ancient China? Guess, then step through 2009 to 2026 as DNA and ancient proteins identify Denisovans and late <i>Homo erectus</i>, and weigh what the evidence can and can’t show.</p>
+        <p>Which other kinds of humans lived in ancient China? Guess, then step through 2009 to 2026 as DNA and ancient proteins identify Denisovans and late <em>Homo erectus</em>, and weigh what the evidence can and can’t show.</p>
         <span class="go">Explore it →</span>
       </div>
     </a>
@@ -287,7 +294,7 @@ h2[id]{scroll-margin-top:16px}
 
   <section class="a11y" aria-labelledby="a11y">
     <h2 id="a11y">Accessibility</h2>
-    <p>I want these sites to work for everyone, including people who use screen readers, keyboards, or screen magnification. They aim to meet <a href="https://www.w3.org/TR/WCAG21/" target="_blank" rel="noopener">WCAG 2.1</a> Level AA.</p>
+    <p>I want these sites to work for everyone, including people who use screen readers, keyboards, or screen magnification. They aim to meet <a href="https://www.w3.org/TR/WCAG21/" target="_blank" rel="noopener">WCAG 2.1<span class="vh"> (opens in a new tab)</span></a> Level AA.</p>
     <ul>
       <li>All buttons, sliders, and links can be reached and used with a keyboard, and show a visible outline when selected.</li>
       <li>Charts have text descriptions, and many also have a data table or a slider that reads out each value. The map has a searchable list of every place.</li>
@@ -297,7 +304,7 @@ h2[id]{scroll-margin-top:16px}
     <p>I checked the sites in November 2026 with automated accessibility testing plus keyboard and small-screen checks. They haven’t yet been tested by people who use screen readers every day, so there may be problems I haven’t caught. If something doesn’t work for you, please let me know through the “Suggest a correction” link on any project page.</p>
   </section>
   </main>
-  <footer>© 2026 Gwen Sharp. Projects are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a>, except Cultural Variation in Gender, which is <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Map image © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors.</footer>
+  <footer>© 2026 Gwen Sharp. Projects are licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0<span class="vh"> (opens in a new tab)</span></a>, except Cultural Variation in Gender, which is <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0<span class="vh"> (opens in a new tab)</span></a>. Map image © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap<span class="vh"> (opens in a new tab)</span></a> contributors.</footer>
 </div>
 </body>
 </html>
